@@ -1,4 +1,13 @@
 > [!WARNING]
+> ## Archived
+>
+> After the latest updates to the Apex Charts Card, I have decided to archive this fork of the Mini Graph Card
+>
+> All the features I needed are now awailable in the Apex Charts Card, so I have switched to that. Maintaining this fork is no longer
+> something I will use resources for. 
+
+
+> [!WARNING]
 > ## This is an experimental fork
 >
 > This branch is **not** the official [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card).
